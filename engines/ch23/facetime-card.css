@@ -1,0 +1,183 @@
+/* Extracted CH 21 COMING SOON card rules, scoped inside CH 23's 960x720 scaled broadcast frame. */
+.ch23-frame-960 .facetime-layer {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "Jokerman", "Comic Sans MS", fantasy;
+}
+
+.ch23-frame-960 .facetime-coming-front,
+.ch23-frame-960 .facetime-bear-reveal {
+  position: absolute;
+  inset: 0;
+  background: #ffffff;
+}
+
+.ch23-frame-960 .facetime-coming-front {
+  z-index: 3;
+  animation: facetime-front-cycle 14s steps(1, end) infinite;
+}
+
+.ch23-frame-960 .facetime-coming-front h1 {
+  position: absolute;
+  left: 92px;
+  top: 280px;
+  width: 0;
+  margin: 0;
+  overflow: hidden;
+  color: #111111;
+  font-family: "Jokerman", "Comic Sans MS", fantasy;
+  font-size: 80px;
+  font-weight: normal;
+  line-height: 1.2;
+  white-space: nowrap;
+  animation: facetime-write 14s steps(16, end) infinite;
+}
+
+.ch23-frame-960 .facetime-quill {
+  position: absolute;
+  z-index: 5;
+  left: 76px;
+  top: 336px;
+  width: 180px;
+  height: 90px;
+  animation: facetime-quill-write 14s cubic-bezier(.22, .7, .25, 1) infinite;
+}
+
+.ch23-frame-960 .facetime-quill svg { width: 100%; height: 100%; overflow: visible; }
+.ch23-frame-960 .facetime-quill path { fill: #d9b15d; stroke: #111111; stroke-width: 3; }
+
+.ch23-frame-960 .facetime-fairy-dust i {
+  position: absolute;
+  z-index: 4;
+  left: 125px;
+  top: 386px;
+  color: #ff36d1;
+  font-family: Georgia, serif;
+  font-style: normal;
+  font-size: 28px;
+  opacity: 0;
+  animation: facetime-dust-one 14s linear infinite;
+}
+
+.ch23-frame-960 .facetime-fairy-dust i::before { content: "✦"; }
+.ch23-frame-960 .facetime-fairy-dust i:nth-child(2) { color: #35a7ff; animation-name: facetime-dust-two; }
+.ch23-frame-960 .facetime-fairy-dust i:nth-child(3) { color: #ffd400; animation-name: facetime-dust-three; }
+.ch23-frame-960 .facetime-fairy-dust i:nth-child(4) { color: #55c45a; animation-name: facetime-dust-four; }
+.ch23-frame-960 .facetime-fairy-dust i:nth-child(5) { color: #ff6d00; animation-name: facetime-dust-two; animation-delay: .35s; }
+.ch23-frame-960 .facetime-fairy-dust i:nth-child(6) { color: #9f57ff; animation-name: facetime-dust-three; animation-delay: .55s; }
+.ch23-frame-960 .facetime-fairy-dust i:nth-child(7) { color: #ff36d1; animation-name: facetime-dust-four; animation-delay: .75s; }
+.ch23-frame-960 .facetime-fairy-dust i:nth-child(8) { color: #35a7ff; animation-delay: .95s; }
+
+.ch23-frame-960 .facetime-shards { position: absolute; inset: 0; z-index: 6; pointer-events: none; }
+.ch23-frame-960 .facetime-shards i {
+  position: absolute;
+  width: 330px;
+  height: 260px;
+  background: #ffffff;
+  border: 1px solid #b9b9b9;
+  opacity: 0;
+  animation: facetime-shard-a 14s ease-in infinite;
+}
+.ch23-frame-960 .facetime-shards i:nth-child(1) { left: 0; top: 0; clip-path: polygon(0 0, 100% 0, 42% 100%); }
+.ch23-frame-960 .facetime-shards i:nth-child(2) { left: 315px; top: 0; clip-path: polygon(0 0, 100% 0, 62% 100%, 8% 72%); animation-name: facetime-shard-b; }
+.ch23-frame-960 .facetime-shards i:nth-child(3) { right: 0; top: 0; clip-path: polygon(0 0, 100% 0, 100% 100%, 28% 68%); animation-name: facetime-shard-c; }
+.ch23-frame-960 .facetime-shards i:nth-child(4) { left: 0; top: 235px; clip-path: polygon(0 0, 76% 25%, 100% 100%, 0 100%); animation-name: facetime-shard-b; }
+.ch23-frame-960 .facetime-shards i:nth-child(5) { left: 290px; top: 220px; clip-path: polygon(18% 0, 100% 22%, 68% 100%, 0 74%); animation-name: facetime-shard-c; }
+.ch23-frame-960 .facetime-shards i:nth-child(6) { right: 0; top: 245px; clip-path: polygon(20% 0, 100% 0, 100% 100%, 0 72%); }
+.ch23-frame-960 .facetime-shards i:nth-child(7) { left: 80px; bottom: 0; clip-path: polygon(0 22%, 82% 0, 100% 100%, 0 100%); animation-name: facetime-shard-c; }
+.ch23-frame-960 .facetime-shards i:nth-child(8) { right: 90px; bottom: 0; clip-path: polygon(12% 0, 100% 20%, 100% 100%, 0 100%); animation-name: facetime-shard-b; }
+
+.ch23-frame-960 .facetime-bear-reveal {
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  animation: facetime-bears-cycle 14s steps(1, end) infinite;
+}
+
+.ch23-frame-960 .facetime-stick-bears {
+  width: 820px;
+  height: 300px;
+  fill: none;
+  stroke: #111111;
+  stroke-width: 8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ch23-frame-960 .facetime-bear-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: -8px;
+  color: #111111;
+  font-family: "Jokerman", "Comic Sans MS", fantasy;
+  text-align: center;
+}
+
+.ch23-frame-960 .facetime-bear-title span {
+  font-size: 40px;
+  text-decoration: line-through;
+  text-decoration-color: #d00000;
+  text-decoration-thickness: 8px;
+}
+
+.ch23-frame-960 .facetime-bear-title strong {
+  font-size: 72px;
+  font-weight: normal;
+  line-height: 1.05;
+}
+
+.ch23-frame-960.is-paused * {
+  animation-play-state: paused !important;
+}
+
+@keyframes facetime-write {
+  0%, 5% { width: 0; }
+  31%, 43% { width: 800px; }
+  44%, 100% { width: 0; }
+}
+
+@keyframes facetime-quill-write {
+  0%, 4% { transform: translate(-35px, 16px) rotate(-9deg); opacity: 1; }
+  31% { transform: translate(690px, -6px) rotate(4deg); opacity: 1; }
+  37% { transform: translate(790px, -150px) rotate(24deg); opacity: 1; }
+  43% { transform: translate(940px, -38px) rotate(50deg); opacity: 1; }
+  44%, 100% { transform: translate(990px, 0) rotate(70deg); opacity: 0; }
+}
+
+@keyframes facetime-dust-one {
+  0%, 7% { transform: translate(0, 0) scale(.5); opacity: 0; }
+  15% { opacity: 1; }
+  38% { transform: translate(740px, -250px) rotate(280deg) scale(1.1); opacity: 1; }
+  44%, 100% { transform: translate(980px, -80px) rotate(480deg); opacity: 0; }
+}
+@keyframes facetime-dust-two {
+  0%, 10% { transform: translate(0, 0) scale(.5); opacity: 0; }
+  18% { opacity: 1; }
+  40% { transform: translate(620px, 210px) rotate(-260deg) scale(1.1); opacity: 1; }
+  45%, 100% { transform: translate(940px, 110px) rotate(-420deg); opacity: 0; }
+}
+@keyframes facetime-dust-three {
+  0%, 12% { transform: translate(0, 0) scale(.5); opacity: 0; }
+  20% { opacity: 1; }
+  39% { transform: translate(510px, -310px) rotate(300deg) scale(1.1); opacity: 1; }
+  45%, 100% { transform: translate(900px, -190px) rotate(520deg); opacity: 0; }
+}
+@keyframes facetime-dust-four {
+  0%, 14% { transform: translate(0, 0) scale(.5); opacity: 0; }
+  22% { opacity: 1; }
+  41% { transform: translate(700px, 75px) rotate(-320deg) scale(1.1); opacity: 1; }
+  46%, 100% { transform: translate(980px, -10px) rotate(-540deg); opacity: 0; }
+}
+
+@keyframes facetime-front-cycle { 0%, 43% { opacity: 1; } 47%, 100% { opacity: 0; } }
+@keyframes facetime-bears-cycle { 0%, 43% { opacity: 0; } 47%, 89% { opacity: 1; } 93%, 100% { opacity: 0; } }
+@keyframes facetime-shard-a { 0%, 43% { opacity: 0; transform: translate(0, 0) rotate(0); } 44% { opacity: 1; } 55%, 100% { opacity: 0; transform: translate(-440px, 360px) rotate(-42deg); } }
+@keyframes facetime-shard-b { 0%, 43% { opacity: 0; transform: translate(0, 0) rotate(0); } 44% { opacity: 1; } 55%, 100% { opacity: 0; transform: translate(350px, 430px) rotate(58deg); } }
+@keyframes facetime-shard-c { 0%, 43% { opacity: 0; transform: translate(0, 0) rotate(0); } 44% { opacity: 1; } 55%, 100% { opacity: 0; transform: translate(470px, -330px) rotate(-68deg); } }

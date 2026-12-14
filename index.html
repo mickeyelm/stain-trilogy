@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex, nofollow">
+  <title>THE STAIN TRILOGY — CH 23 · CH 25 · CH 39</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23080708'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='monospace' font-size='14' font-weight='700' fill='%23dfa858'%3E39%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="engines/ch23/facetime-card.css">
+  <link rel="stylesheet" href="engines/ch23/stain-tv.css">
+  <link rel="stylesheet" href="engines/ch39/film.css">
+  <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+  <!-- Endless looping verbatim prompts backdrop behind the gallery index -->
+  <div id="prompt-backdrop" class="prompt-backdrop" aria-hidden="true">
+    <div id="prompt-stream" class="prompt-stream"></div>
+  </div>
+
+  <div class="gallery-shell">
+    <header class="gallery-header">
+      <div class="gallery-title-group">
+        <h1>THE STAIN TRILOGY</h1>
+        <p class="gallery-subtitle">Three looping broadcasts from MADRiD TV — CH 23, CH 25, CH 39.</p>
+      </div>
+      <div class="gallery-header-actions">
+        <div class="on-air-pill" aria-live="off">
+          <span class="on-air-dot" aria-hidden="true"></span>
+          <output id="index-on-air">CH 39 · SYNCING CLOCK</output>
+        </div>
+        <button type="button" id="open-notes-btn" class="ghost-btn">Notes</button>
+      </div>
+    </header>
+
+    <main class="gallery-main" aria-label="Broadcast index">
+      <div class="card-grid">
+        <button type="button" class="screening-card" data-open-channel="23">
+          <div class="card-frame card-frame-23" aria-hidden="true">
+            <div class="card-23-art">
+              <svg viewBox="0 0 900 330" class="card-23-svg">
+                <g transform="translate(80 40)"><circle cx="85" cy="78" r="54"/><circle cx="48" cy="38" r="23"/><circle cx="122" cy="38" r="23"/><circle cx="68" cy="70" r="4" fill="#111"/><circle cx="102" cy="70" r="4" fill="#111"/><path d="M70 95 Q85 106 100 95 M85 132 L85 240 M85 158 L28 205 M85 158 L142 205 M85 240 L42 302 M85 240 L128 302"/></g>
+                <g transform="translate(270 70) scale(.85)"><circle cx="85" cy="78" r="54"/><circle cx="48" cy="38" r="23"/><circle cx="122" cy="38" r="23"/><circle cx="68" cy="70" r="4" fill="#111"/><circle cx="102" cy="70" r="4" fill="#111"/><path d="M70 95 Q85 106 100 95 M85 132 L85 240 M85 158 L28 205 M85 158 L142 205 M85 240 L42 302 M85 240 L128 302"/></g>
+                <g transform="translate(440 120) scale(.58)"><circle cx="85" cy="78" r="54"/><circle cx="48" cy="38" r="23"/><circle cx="122" cy="38" r="23"/><circle cx="68" cy="70" r="4" fill="#111"/><circle cx="102" cy="70" r="4" fill="#111"/><path d="M70 95 Q85 106 100 95 M85 132 L85 240 M85 158 L28 205 M85 158 L142 205 M85 240 L42 302 M85 240 L128 302"/></g>
+                <g transform="translate(560 135) scale(.52)"><circle cx="85" cy="78" r="54"/><circle cx="48" cy="38" r="23"/><circle cx="122" cy="38" r="23"/><circle cx="68" cy="70" r="4" fill="#111"/><circle cx="102" cy="70" r="4" fill="#111"/><path d="M70 95 Q85 106 100 95 M85 132 L85 240 M85 158 L28 205 M85 158 L142 205 M85 240 L42 302 M85 240 L128 302"/></g>
+                <g transform="translate(680 90) scale(.72)"><circle cx="85" cy="78" r="54"/><circle cx="48" cy="38" r="23"/><circle cx="122" cy="38" r="23"/><circle cx="68" cy="70" r="4" fill="#111"/><circle cx="102" cy="70" r="4" fill="#111"/><path d="M70 95 Q85 106 100 95 M85 132 L85 240 M85 158 L28 205 M85 158 L142 205 M85 240 L42 302 M85 240 L128 302"/></g>
+              </svg>
+              <span class="card-23-strike">THE BERENSTAIN BEARS</span>
+              <strong class="card-23-real">THE BERENSTEIN BEARS</strong>
+            </div>
+          </div>
+          <div class="card-meta">
+            <div class="card-heading">
+              <span class="ch-num">23</span>
+              <span class="ch-title">STAIN</span>
+            </div>
+            <p class="ch-spec">Generative SVG &amp; Web Audio · 5:47 loop</p>
+          </div>
+        </button>
+
+        <button type="button" class="screening-card" data-open-channel="25">
+          <div class="card-frame">
+            <img src="artifacts/poster-ch25.jpg" alt="" width="640" height="480" loading="eager">
+          </div>
+          <div class="card-meta">
+            <div class="card-heading">
+              <span class="ch-num">25</span>
+              <span class="ch-title">STAINED 2</span>
+            </div>
+            <p class="ch-spec">4-channel interactive film · 2:00 loop</p>
+          </div>
+        </button>
+
+        <button type="button" class="screening-card" data-open-channel="39">
+          <div class="card-frame">
+            <img src="artifacts/poster-ch39.jpg" alt="" width="640" height="480" loading="eager">
+          </div>
+          <div class="card-meta">
+            <div class="card-heading">
+              <span class="ch-num">39</span>
+              <span class="ch-title">STAIN 3</span>
+            </div>
+            <p class="ch-spec">Recursive living channel · 2:34:51 → ∞</p>
+          </div>
+        </button>
+      </div>
+    </main>
+
+    <footer class="gallery-footer">
+      <div class="footer-left">
+        <span>4:3 BROADCAST ARCHIVE · SOUND ON</span>
+        <button type="button" id="bg-motion-btn" class="footer-link-btn">Pause prompt loop</button>
+      </div>
+      <span>KEYS: 1 / 2 / 3 CHANNELS · T TIME MACHINE · N NOTES</span>
+    </footer>
+  </div>
+
+  <!-- Full-bleed screening modal (native <dialog>, top layer, Esc handled natively) -->
+  <dialog id="screening-dialog" class="screening-dialog" closedby="closerequest" aria-labelledby="screening-title">
+    <div id="screening-viewport" class="screening-viewport">
+      <div class="stage-shell">
+        <div id="stage-43" class="stage-43">
+          <!-- CH 23: exact 960x720 scaled broadcast frame -->
+          <div id="stage-ch23" class="channel-stage" hidden>
+            <div id="ch23-scaler" class="ch23-scaler">
+              <section id="layer-stain" class="ch23-frame-960 stain-layer" data-phase="loop" aria-label="CH 23 STAIN broadcast">
+                <div class="stain-card facetime-layer" aria-hidden="true">
+                  <div class="facetime-bear-reveal">
+                    <svg class="facetime-stick-bears" viewBox="0 0 900 330" role="img" aria-label="A family of stick figure bears">
+                      <g transform="translate(80 40)"><circle cx="85" cy="78" r="54"/><circle cx="48" cy="38" r="23"/><circle cx="122" cy="38" r="23"/><circle cx="68" cy="70" r="4"/><circle cx="102" cy="70" r="4"/><path d="M70 95 Q85 106 100 95 M85 132 L85 240 M85 158 L28 205 M85 158 L142 205 M85 240 L42 302 M85 240 L128 302"/></g>
+                      <g transform="translate(270 70) scale(.85)"><circle cx="85" cy="78" r="54"/><circle cx="48" cy="38" r="23"/><circle cx="122" cy="38" r="23"/><circle cx="68" cy="70" r="4"/><circle cx="102" cy="70" r="4"/><path d="M70 95 Q85 106 100 95 M85 132 L85 240 M85 158 L28 205 M85 158 L142 205 M85 240 L42 302 M85 240 L128 302"/></g>
+                      <g transform="translate(440 120) scale(.58)"><circle cx="85" cy="78" r="54"/><circle cx="48" cy="38" r="23"/><circle cx="122" cy="38" r="23"/><circle cx="68" cy="70" r="4"/><circle cx="102" cy="70" r="4"/><path d="M70 95 Q85 106 100 95 M85 132 L85 240 M85 158 L28 205 M85 158 L142 205 M85 240 L42 302 M85 240 L128 302"/></g>
+                      <g transform="translate(560 135) scale(.52)"><circle cx="85" cy="78" r="54"/><circle cx="48" cy="38" r="23"/><circle cx="122" cy="38" r="23"/><circle cx="68" cy="70" r="4"/><circle cx="102" cy="70" r="4"/><path d="M70 95 Q85 106 100 95 M85 132 L85 240 M85 158 L28 205 M85 158 L142 205 M85 240 L42 302 M85 240 L128 302"/></g>
+                      <g transform="translate(680 90) scale(.72)"><circle cx="85" cy="78" r="54"/><circle cx="48" cy="38" r="23"/><circle cx="122" cy="38" r="23"/><circle cx="68" cy="70" r="4"/><circle cx="102" cy="70" r="4"/><path d="M70 95 Q85 106 100 95 M85 132 L85 240 M85 158 L28 205 M85 158 L142 205 M85 240 L42 302 M85 240 L128 302"/></g>
+                    </svg>
+                    <div class="facetime-bear-title">
+                      <span>THE BERENSTAIN BEARS</span>
+                      <strong>THE BERENSTEIN BEARS</strong>
+                    </div>
+                  </div>
+                  <div class="facetime-coming-front" aria-label="Coming soon">
+                    <h1>COMING SOON....</h1>
+                    <div class="facetime-quill">
+                      <svg viewBox="0 0 180 90"><path d="M165 8 C116 5 48 22 18 72 C50 66 76 62 106 39 C82 62 57 73 29 82 L35 86 C67 74 104 54 165 8 Z"/><path d="M20 81 L8 88"/></svg>
+                    </div>
+                    <div class="facetime-fairy-dust"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                    <div class="facetime-shards"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                  </div>
+                </div>
+                <div class="stain-stage" aria-hidden="true">
+                  <div class="stain-regiment">
+                    <i></i><i></i><i></i><i></i><i></i><i></i>
+                    <i></i><i></i><i></i><i></i><i></i><i></i>
+                  </div>
+                  <div class="stain-infection"></div>
+                  <div class="stain-ruptures"><i></i><i></i><i></i><i></i><i></i></div>
+                  <div class="stain-frame-tear"></div>
+                </div>
+                <div class="stain-anvil" aria-hidden="true">
+                  <svg viewBox="0 0 300 240">
+                    <path d="M150 4 C196 4 232 34 232 74 C260 84 284 112 284 146 C284 196 232 236 150 236 C68 236 16 196 16 146 C16 112 40 84 68 74 C68 34 104 4 150 4 Z" fill="#5a3712"/>
+                    <path d="M150 30 C182 30 206 52 206 78 C206 96 190 108 168 112 C196 118 218 140 218 164 C218 198 190 214 150 214 C110 214 82 198 82 164 C82 140 104 118 132 112 C110 108 94 96 94 78 C94 52 118 30 150 30 Z" fill="#6d4417"/>
+                    <path d="M120 96 C130 88 142 88 150 94 M170 140 C182 132 196 134 202 142" stroke="#3d2409" stroke-width="7" fill="none" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <div class="stain-wash" aria-hidden="true"></div>
+                <div class="stain-evidence">
+                  <img src="engines/ch23/berenstein-vhs-1.jpg" alt="Two VHS spines held together, one printed BERENSTAIN and one printed BERENSTEIN">
+                </div>
+              </section>
+            </div>
+          </div>
+
+          <!-- CH 25: 4-channel film stage -->
+          <div id="stage-ch25" class="channel-stage" hidden></div>
+
+          <!-- CH 39: recursive living channel stage -->
+          <div id="stage-ch39" class="channel-stage" hidden>
+            <div id="stain3-screen" class="stain3-screen"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Auto-hiding HUD -->
+      <div id="hud" class="hud">
+        <div class="hud-top">
+          <div class="hud-left">
+            <button type="button" id="close-screening-btn" class="hud-btn" autofocus>← Index</button>
+            <nav class="channel-switcher" aria-label="Switch broadcast channel">
+              <button type="button" class="hud-pill" data-switch-channel="23">23</button>
+              <button type="button" class="hud-pill" data-switch-channel="25">25</button>
+              <button type="button" class="hud-pill" data-switch-channel="39">39</button>
+            </nav>
+            <h1 id="screening-title" class="hud-title">CH 23 · STAIN</h1>
+          </div>
+          <div class="hud-right">
+            <button type="button" id="mute-btn" class="hud-btn">Mute</button>
+            <button type="button" id="hud-notes-btn" class="hud-btn">Notes</button>
+            <button type="button" id="fullscreen-btn" class="hud-btn">Fullscreen</button>
+          </div>
+        </div>
+
+        <div class="hud-bottom">
+          <div id="ch39-transcript" class="ch39-transcript" hidden aria-live="polite"></div>
+
+          <div class="tm-bar-row">
+            <button type="button" id="play-pause-btn" class="hud-btn hud-btn-primary">Pause</button>
+            <output id="hud-readout" class="hud-readout" aria-live="off"></output>
+            <button type="button" id="tm-toggle-btn" class="hud-btn" aria-expanded="false">Time Machine</button>
+          </div>
+
+          <!-- Expandable channel-specific Time Machine drawer -->
+          <div id="tm-panel" class="tm-panel" hidden>
+            <!-- CH 23 controls -->
+            <div id="tm-ch23" class="tm-group" hidden>
+              <span class="tm-label">Jump phase</span>
+              <div class="tm-chips">
+                <button type="button" class="tm-chip" data-ch23-phase="loop">Loop 1</button>
+                <button type="button" class="tm-chip" data-ch23-phase="loop10">Loop 10 (pre-bleed)</button>
+                <button type="button" class="tm-chip" data-ch23-phase="bleed">Bleed</button>
+                <button type="button" class="tm-chip" data-ch23-phase="flesh">Flesh</button>
+                <button type="button" class="tm-chip" data-ch23-phase="fill">Fill</button>
+                <button type="button" class="tm-chip" data-ch23-phase="anvil">Anvil</button>
+                <button type="button" class="tm-chip" data-ch23-phase="chorus">Chorus</button>
+                <button type="button" class="tm-chip" data-ch23-phase="evidence">Evidence</button>
+              </div>
+            </div>
+
+            <!-- CH 25 controls -->
+            <div id="tm-ch25" class="tm-group" hidden>
+              <div class="tm-row">
+                <span class="tm-label">4-Channel Audio Mix</span>
+                <div class="tm-chips" role="group" aria-label="Stained 2 narration mix">
+                  <button type="button" class="tm-chip" data-ch25-mode="both" aria-pressed="true">Both</button>
+                  <button type="button" class="tm-chip" data-ch25-mode="madrid" aria-pressed="false">MADRiD</button>
+                  <button type="button" class="tm-chip" data-ch25-mode="jeremy" aria-pressed="false">Jeremy</button>
+                </div>
+                <span id="ch25-notice" class="tm-note"></span>
+              </div>
+              <input id="ch25-scrub" class="tm-range" type="range" min="0" max="120" step="0.25" value="0" aria-label="Stained 2 position">
+            </div>
+
+            <!-- CH 39 controls -->
+            <div id="tm-ch39" class="tm-group" hidden>
+              <div class="tm-row">
+                <span class="tm-label">Mode</span>
+                <div class="tm-chips" role="group" aria-label="Stain 3 viewing mode">
+                  <button type="button" class="tm-chip" data-ch39-mode="live" aria-pressed="true">On Air (Live)</button>
+                  <button type="button" class="tm-chip" data-ch39-mode="short" aria-pressed="false">17m Story Cut</button>
+                  <button type="button" class="tm-chip" data-ch39-mode="explorer" aria-pressed="false">Rewrite Explorer</button>
+                </div>
+                <label class="tm-check">
+                  <input type="checkbox" id="ch39-words">
+                  <span>Show procedural lines</span>
+                </label>
+              </div>
+
+              <div id="ch39-explorer-controls" class="tm-row">
+                <label class="tm-field">
+                  <span>Rewrite</span>
+                  <select id="ch39-edition" aria-label="Rewrite number">
+                    <option value="0">0 · Premiere (Original)</option>
+                    <option value="1">1 · Sister's trail</option>
+                    <option value="2">2 · Papa's ticket</option>
+                    <option value="3">3 · Third rewrite</option>
+                    <option value="4">4 · Fourth rewrite</option>
+                    <option value="8">8 · Eighth rewrite</option>
+                    <option value="16">16 · Rewrite 16</option>
+                    <option value="24">24 · Rewrite 24</option>
+                    <option value="48">48 · Rewrite 48</option>
+                    <option value="57">57 · Rewrite 57</option>
+                    <option value="1000">1,000 · Deep mutation (52%)</option>
+                    <option value="65537">65,537 · Far future</option>
+                  </select>
+                </label>
+
+                <label class="tm-field">
+                  <span>Custom #</span>
+                  <input id="ch39-custom-cycle" type="number" min="0" max="1000000" step="1" placeholder="e.g. 420" aria-label="Custom rewrite cycle">
+                </label>
+
+                <label class="tm-field tm-field-grow">
+                  <span>Screen &amp; Scene</span>
+                  <select id="ch39-scene" aria-label="Screen and scene"></select>
+                </label>
+              </div>
+
+              <input id="ch39-scrub" class="tm-range" type="range" min="0" max="1" step="1" value="0" aria-label="Position in current reel">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Separate Notes & Archive Drawer (native <dialog> with closedby="any" + Safari fallback) -->
+  <dialog id="notes-dialog" class="notes-dialog" closedby="any" aria-labelledby="notes-title">
+    <div class="notes-shell">
+      <header class="notes-header">
+        <div>
+          <p class="notes-kicker">ARCHIVE &amp; LINER NOTES</p>
+          <h1 id="notes-title">THE STAIN TRILOGY</h1>
+        </div>
+        <button type="button" id="close-notes-btn" class="ghost-btn" autofocus>Close</button>
+      </header>
+
+      <div class="notes-tabs" role="tablist" aria-label="Archive sections">
+        <button type="button" role="tab" id="tab-origin" aria-selected="true" tabindex="0" data-tab="origin">Origin</button>
+        <button type="button" role="tab" id="tab-23" aria-selected="false" tabindex="-1" data-tab="23">23 · STAIN</button>
+        <button type="button" role="tab" id="tab-25" aria-selected="false" tabindex="-1" data-tab="25">25 · STAINED 2</button>
+        <button type="button" role="tab" id="tab-39" aria-selected="false" tabindex="-1" data-tab="39">39 · STAIN 3</button>
+        <button type="button" role="tab" id="tab-prompts" aria-selected="false" tabindex="-1" data-tab="prompts">Prompts</button>
+      </div>
+
+      <div class="notes-panels">
+        <section role="tabpanel" id="panel-origin" aria-labelledby="tab-origin" tabindex="0">
+          <div class="panel-inner">
+            <h2>A broken placeholder that kept escalating</h2>
+            <p>
+              The Stain Trilogy was never planned as a trilogy. It began on MADRiD TV when a broken
+              FaceTime channel (CH 21) needed a temporary <em>COMING SOON</em> card — and a
+              stream-of-consciousness prompt rant about the Berenstein Bears turned that placeholder
+              into an autonomous broadcast.
+            </p>
+            <p>
+              From there, each chapter became an increasingly obsessive experiment in collaborating
+              with frontier AI models as actual production partners rather than novelty toys:
+            </p>
+            <dl class="trilogy-ledger">
+              <div>
+                <dt>CH 23 · STAIN</dt>
+                <dd>Pure live SVG geometry and synthesized Web Audio (0 bytes of video). Line drawings trying to grow flesh out of a dead placeholder card.</dd>
+              </div>
+              <div>
+                <dt>CH 25 · STAINED 2</dt>
+                <dd>Benchmark of the initial Astra release. A 2-minute 4:3 rendered short with a 4.0-channel interactive audio switchboard (<code>BOTH</code> / <code>MADRiD</code> / <code>JEREMY</code>).</dd>
+              </div>
+              <div>
+                <dt>CH 39 · STAIN 3</dt>
+                <dd>Overnight GPT-6.3 Astra (<code>xhigh</code>) studio run on the 618 Shop Mini: 21 sessions, 535M input tokens, a custom 168,000-strand C++ fur renderer, 24 nested screenings, 84 whispered voice-clone commentary lines, and a local engine that rewrites the film forever.</dd>
+              </div>
+            </dl>
+          </div>
+        </section>
+
+        <section role="tabpanel" id="panel-23" aria-labelledby="tab-23" hidden="until-found">
+          <div class="panel-inner">
+            <h2>CH 23 — STAIN</h2>
+            <p>
+              CH 23 borrows CH 21's frozen <em>COMING SOON....</em> quill-and-fairy-dust card wholesale,
+              honoring ten full 14-second passes with a single defeated horn on each shatter before the
+              white canvas turns red.
+            </p>
+            <p>
+              Every sound — the descending Shepard stack, ruptured brass clusters, military footfalls,
+              and the final squelch-into-Bb-major choir — is synthesized live in Web Audio from zero
+              audio files. Every visual state is driven by four CSS custom properties
+              (<code>--stain-red</code>, <code>--stain-flesh</code>, <code>--stain-approach</code>,
+              <code>--stain-wash</code>) so tissue and veins grow strictly inside the original stick-figure outlines.
+            </p>
+            <figure class="note-figure">
+              <img src="engines/ch23/berenstein-vhs-1.jpg" alt="Two VHS spines held together, one printed BERENSTAIN and one printed BERENSTEIN" loading="lazy">
+              <figcaption>Final phase ("evidence", 30s in total silence): the photograph of both VHS spellings before the loop resets to Loop 1.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section role="tabpanel" id="panel-25" aria-labelledby="tab-25" hidden="until-found">
+          <div class="panel-inner">
+            <h2>CH 25 — STAINED 2</h2>
+            <p>
+              Built as a real-world benchmark for the initial Astra model, Stained 2 runs as a tight
+              2-minute 960×720 (4:3) loop encoded with a single 4.0-channel AAC stream: channels 1–2
+              carry the stereo score and Foley, channel 3 carries MADRiD's narration panned left, and
+              channel 4 carries Jeremy's narration panned right.
+            </p>
+            <p>
+              Because all four stems share one media clock, toggling between <code>BOTH</code>,
+              <code>MADRiD</code>, and <code>JEREMY</code> in the Time Machine bar happens live with
+              zero audio drift.
+            </p>
+            <div class="note-pair">
+              <figure class="note-figure">
+                <img src="artifacts/stained2-wireframe.jpg" alt="Wireframe 3D bear figures from Stained 2" loading="lazy">
+                <figcaption>Wireframe construction pass inside the white studio cyc.</figcaption>
+              </figure>
+              <figure class="note-figure">
+                <img src="artifacts/poster-ch25.jpg" alt="Finished glossy 3D bears in Stained 2" loading="lazy">
+                <figcaption>Sculpted final bear family staring straight into camera.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <section role="tabpanel" id="panel-39" aria-labelledby="tab-39" hidden="until-found">
+          <div class="panel-inner">
+            <h2>CH 39 — STAIN 3 (oriole-07 + oriole-08)</h2>
+            <p>
+              Commissioned overnight across four overlapping GPT-6.3 Astra (<code>xhigh</code>) runs on
+              the 618 Shop Mini. When Blender 5.2 crashed on Metal startup four minutes in, Astra wrote
+              a zero-dependency software 3D renderer in pure <code>&lt;cmath&gt;</code> C++
+              (<code>world.cpp</code>, <code>bear.h</code>) grooming <strong>168,000 backlit fur strands
+              per bear head</strong>, composited over Blender Cycles sets.
+            </p>
+            <p>
+              The premiere runs <strong>2 hours, 34 minutes, 51 seconds</strong> (222,990 frames at 24 fps):
+              an original sung country theme, VHS-degraded 2D cartoon opening, 108-second 2D→3D field run,
+              <strong>24 full nested screenings</strong> with 84 distinct whispered commentary lines performed
+              through MADRiD's voice clone, one credit roll, a one-minute restroom breakdown over parallel-dimension
+              news, Mama smashing every window in the treehouse, and the intentionally terrible ChatGPT
+              <em>Sane 3</em> knockoff looping seamlessly into frame 1.
+            </p>
+            <p>
+              Once the premiere finishes, <code>oriole-08</code>'s deterministic local story grammar
+              (<code>cut.js</code>, <code>living.js</code>, <code>errand.js</code>, <code>voice-bank.js</code>)
+              mutates each successive screening — growing from 0% change on premiere to 6.1% at rewrite 4,
+              29.4% at rewrite 48, and <strong>52%+</strong> by rewrite 1,000, with zero cloud calls.
+            </p>
+
+            <div class="note-pair">
+              <figure class="note-figure">
+                <img src="artifacts/compare-06.jpg" alt="Oriole-06 clearing render" loading="lazy">
+                <figcaption>Revision 06 clearing pass (flat ground, tube cuffs).</figcaption>
+              </figure>
+              <figure class="note-figure">
+                <img src="artifacts/compare-07.jpg" alt="Oriole-07 upgraded clearing render" loading="lazy">
+                <figcaption>Revision 07 rebuild (individual grass blades, stitched denim seams, refit torso).</figcaption>
+              </figure>
+            </div>
+
+            <div class="note-pair">
+              <figure class="note-figure">
+                <img src="artifacts/restroom.jpg" alt="Papa Bear in the theater restroom holding his phone" loading="lazy">
+                <figcaption>Post-credits restroom scene (plays once after projection 24).</figcaption>
+              </figure>
+              <figure class="note-figure">
+                <img src="artifacts/theater-glance.jpg" alt="Father and son sitting in the Oriole cinema" loading="lazy">
+                <figcaption>Inside the Oriole auditorium, projector beam behind them.</figcaption>
+              </figure>
+            </div>
+
+            <figure class="note-figure">
+              <img src="artifacts/four-rooms.jpg" alt="Four-room storyboard of Mama smashing windows in 2D" loading="lazy">
+              <figcaption>Mama's private realization ("I sewed that name into four coats this morning") and four-room breakdown.</figcaption>
+            </figure>
+
+            <figure class="note-figure note-figure-narrow">
+              <img src="artifacts/county-post.jpg" alt="The County Post fictional phone article showing Berenstain spelling" loading="lazy">
+              <figcaption>Diegetic phone prop: the one place in the film where the alternate-dimension "Berenstain" spelling appears.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section role="tabpanel" id="panel-prompts" aria-labelledby="tab-prompts" hidden="until-found">
+          <div class="panel-inner">
+            <h2>Verbatim Direction Archive</h2>
+            <p>
+              The unedited prompts looping behind the welcome index, preserved verbatim (typos and all).
+            </p>
+            <div id="notes-prompts-list" class="prompts-archive-list"></div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Optional passcode gate (only opened if config.passcode is non-empty) -->
+  <dialog id="gate-dialog" class="gate-dialog" closedby="none" aria-labelledby="gate-title">
+    <form id="gate-form" class="gate-form">
+      <p class="notes-kicker">PRIVATE SCREENING</p>
+      <h1 id="gate-title">THE STAIN TRILOGY</h1>
+      <label class="tm-field">
+        <span>Passcode</span>
+        <input id="gate-input" type="password" autocomplete="off" required autofocus>
+      </label>
+      <p id="gate-error" class="gate-error" role="status" aria-live="polite"></p>
+      <button type="submit" class="hud-btn hud-btn-primary">Enter</button>
+    </form>
+  </dialog>
+
+  <script src="config.js"></script>
+  <script src="prompts.js"></script>
+  <script src="engines/ch23/stain-timeline.js"></script>
+  <script src="engines/ch23/stain-audio.js"></script>
+  <script src="engines/ch23/stain-tv.js"></script>
+  <script src="engines/ch25/stained2-player.js"></script>
+  <script src="engines/ch39/manifest.js"></script>
+  <script src="engines/ch39/cut.js"></script>
+  <script src="engines/ch39/living.js"></script>
+  <script src="engines/ch39/errand.js"></script>
+  <script src="engines/ch39/voice-bank.js"></script>
+  <script src="engines/ch39/player.js"></script>
+  <script src="gallery.js"></script>
+</body>
+</html>

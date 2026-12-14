@@ -1,0 +1,15 @@
+[
+  {
+    "AllowedOrigins": [
+      "https://mickeyelm.github.io",
+      "https://onlymadrids.com",
+      "https://www.onlymadrids.com",
+      "http://127.0.0.1:8739",
+      "http://localhost:8739"
+    ],
+    "AllowedMethods": ["GET", "HEAD"],
+    "AllowedHeaders": ["Range"],
+    "ExposeHeaders": ["Content-Length", "Content-Range", "Accept-Ranges"],
+    "MaxAgeSeconds": 86400
+  }
+]
